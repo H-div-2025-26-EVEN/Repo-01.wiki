@@ -15,10 +15,12 @@ The machine should support different thread materials such as cotton, wool, and 
 The design should be easy to assemble and maintain.
 
 The total cost should be within ₹5000.
+
 ##3.3 Identifying Client’s Objectives
 Problem Definition Version 1.1
 
 To design and develop a portable braiding machine capable of interlacing multiple yarn strands using a rotating carrier mechanism driven by a gear motor. The machine should produce continuous braids with uniform pattern and tension, while being simple, lightweight, and suitable for educational demonstrations.
+
 ###
 3.4 Identifying Constraints
 Problem Definition Version 1.2
@@ -36,6 +38,8 @@ Material constraint: Lightweight and easily available materials must be used.
 Safety constraint: Moving parts must be enclosed and safe to operate.
 
 Operational constraint: The machine must operate with 3–6 strands and support multiple thread types.
+
+
 ####3.5 Establishing the Functions
 Problem Definition Version 1.3
 
