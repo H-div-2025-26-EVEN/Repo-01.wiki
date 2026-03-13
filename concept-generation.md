@@ -1,4 +1,4 @@
-
+4.1 Establishing Functions
 </head>
 
 <body>
@@ -6,6 +6,7 @@
 <div class="container">
 
 <table>
+
 <tr class="title">
 <td colspan="2">Activity 1</td>
 </tr>
@@ -36,7 +37,7 @@
 </tr>
 
 <tr>
-<td>To produce perfect braid pattern.</td>
+<td>Produce perfect braid pattern.</td>
 <td>Avoid tangling of ropes while braiding.</td>
 </tr>
 
@@ -51,22 +52,22 @@
 </tr>
 
 <tr>
-<td></td>
+<td>—</td>
 <td>Structural frame and vibration control.</td>
 </tr>
 
 <tr>
-<td></td>
+<td>—</td>
 <td>Ensures precise braiding formation.</td>
 </tr>
 
 <tr>
-<td></td>
+<td>—</td>
 <td>Pulls the braided product at a constant rate.</td>
 </tr>
 
 <tr>
-<td></td>
+<td>—</td>
 <td>Guides yarn correctly into the braiding zone.</td>
 </tr>
 
@@ -76,5 +77,8 @@
 
 </body>
 </html>
-<img width="1586" height="632" alt="Screenshot 2026-03-13 000231" src="https://github.com/user-attachments/assets/6a4f349b-311a-403f-9c12-846532d62e60" />
+4.2 Function Tree
+<img width="1586" height="632" alt="Screenshot 2026-03-13 000231" src="https://github.com/user-attachments/assets/1ef65cca-1655-4b87-a985-f9b801582c47" />
+
+
 
