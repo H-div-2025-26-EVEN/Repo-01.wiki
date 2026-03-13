@@ -1,49 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Braiding Machine Functions</title>
 
-<style>
-body{
-    font-family: Arial, sans-serif;
-    background:#f5f5f5;
-}
-
-.container{
-    width: 80%;
-    margin: 40px auto;
-}
-
-h2{
-    text-align:center;
-}
-
-table{
-    width:100%;
-    border-collapse: collapse;
-    background:white;
-    box-shadow:0 4px 10px rgba(0,0,0,0.1);
-}
-
-th, td{
-    border:1px solid #999;
-    padding:12px;
-    text-align:left;
-}
-
-th{
-    background:#e6d6a8;
-    font-weight:bold;
-}
-
-.title{
-    background:#d4a6a6;
-    text-align:left;
-    font-weight:bold;
-    font-size:20px;
-}
-</style>
 </head>
 
 <body>
