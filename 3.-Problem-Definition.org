@@ -39,5 +39,7 @@
 | 4   | Make the machine easy to operate              |
 | 5   | Load yarn or wire bobbins easily              |
 | 6   | Maintain and service the machine easily       |
-
+-----------
+* Problem Definition version 1.2
+Design and build a modular, portable braiding machine automated using lightweight materials; use actuators with a guided mechanism for precise strand movement, enable controlled single-cycle braiding under supervision, include labeled wiring, easy-swap modules, a carry handle and padded case, and validate with low-energy operation.
 
