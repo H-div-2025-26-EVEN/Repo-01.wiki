@@ -1,0 +1,43 @@
+
+* NEED STATEMENT FOR BRAIDING MACHINE
+
+* 3.1 QUESTION AND ANSWER
+------------------------------
+
+
+| Questions | Answers | Objective | Function | Constraint |
+|-----------+---------+-----------+----------+------------|
+| What should be the budget? |  |  |  | ✔ |
+| What is braiding machine? | Mechanical/Mechatronics system used to interlace three or more strands (thread/rope/fiber) to form a braid. |  |  | ✔  |
+| What mechanism can synchronize the movement of all strands? | A gear mechanism synchronizes the movement of strands where the main gear drives connected gears. | ✔ |  |  |
+| What type of material should be braided? | Cotton thread / Nylon thread / Woolen thread | ✔ |  |  |
+| Which mode do you prefer? | Provide both manual and motorized modes of operation |  | ✔ |  |
+| Any safety measures needed to add? | Protective casing, emergency stop button, overload protection |  |  | ✔ |
+| How many strands should it braid at a time? | 3 to 6 strands | ✔ |  |  |
+| Which type of power source is used? | 12V DC motor with external power supply if required |  |  | ✔ |
+| Should the machine maintain uniform tension? | Yes, automatic tension control mechanism |  | ✔ |  |
+| What should be the braiding length capacity? | 1 m to 5 m continuous braiding |  |  | ✔ |
+| How much accuracy/quality is expected? | Uniform braid pattern with minimal spacing variation (±2 mm) | ✔ |  |  |
+| Which type of driving mechanism to be used? | DC motor with pulley and gear arrangement |  | ✔ |  |
+| Which materials should be used for the frame? | Mild steel / Aluminium frame / Acrylic support |  |  | ✔ |
+| Which type of guiding mechanism to be used? | Rotating carrier system with circular track |  | ✔ |  |
+| Which type of maintenance & assembly is needed? | Modular design for easy part replacement; labelled wiring | ✔ |  |  |
+| What should be the overall weight of the machine? | Less than 4 kg |  |  | ✔ |
+| Which type of portability method to be used? | Compact base with carrying handle | ✔ |  |  |
+| Maximum dimensions of the machine? | Maximum dimensions should not exceed 1.5 ft × 1.5 ft × 1.5 ft |  |  | ✔ |
+| Operating speed range? | Adjustable speed control (50–300 RPM) for different materials |  |  | ✔ |
+-----------------------------
+* 3.2 Basic survey and requirements
+------
+* 3.3  Identifying Client's  Objective
+
+| No. | Objective                                      |
+|-----+-----------------------------------------------|
+| 1   | Produce braided yarn/cords                    |
+| 2   | Ensure high braid quality                     |
+| 3   | Produce different braid patterns              |
+| 4   | Make the machine easy to operate              |
+| 5   | Load yarn or wire bobbins easily              |
+| 6   | Maintain and service the machine easily       |
+
+
