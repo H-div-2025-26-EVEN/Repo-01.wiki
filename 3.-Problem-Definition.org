@@ -2,7 +2,6 @@
 * NEED STATEMENT FOR BRAIDING MACHINE
 
 * 3.1 QUESTION AND ANSWER
-------------------------------
 
 
 | Questions | Answers | Objective | Function | Constraint |
@@ -26,9 +25,9 @@
 | Which type of portability method to be used? | Compact base with carrying handle | ✔ |  |  |
 | Maximum dimensions of the machine? | Maximum dimensions should not exceed 1.5 ft × 1.5 ft × 1.5 ft |  |  | ✔ |
 | Operating speed range? | Adjustable speed control (50–300 RPM) for different materials |  |  | ✔ |
------------------------------
+
 * 3.2 Basic survey and requirements
-------
+
 * 3.3  Identifying Client's  Objective
 
 | No. | Objective                                      |
@@ -39,7 +38,36 @@
 | 4   | Make the machine easy to operate              |
 | 5   | Load yarn or wire bobbins easily              |
 | 6   | Maintain and service the machine easily       |
------------
-* Problem Definition version 1.2
-Design and build a modular, portable braiding machine automated using lightweight materials; use actuators with a guided mechanism for precise strand movement, enable controlled single-cycle braiding under supervision, include labeled wiring, easy-swap modules, a carry handle and padded case, and validate with low-energy operation.
+   
+* Problem definition version 1.1
 
+To design and develop a portable, cost-effective automated braiding machine that can produce continuous and uniform braids using different types of yarn.
+
+* 3.4 Identifying Constraints
+
+| No | Constraint                  |
+|------+-----------------------------|
+| 1    | Budget within ₹5000        |
+| 2    | Size within 1.5 cubic feet |
+
+* Problem Definition version 1.2
+
+To build using lightweight materials, remain easy to assemble and use, operate within a budget of ₹5,000, and fit within a maximum volume of 1.5 cubic feet.
+
+* 3.5 Establishing the Functions
+
+| No. | Function                                      |
+|-----+----------------------------------------------|
+| 1   | Gear motor rotates gears                     |
+| 2   | Gears rotate bobbins                         |
+| 3   | Carriers move yarn strands                   |
+| 4   | Yarn strands interlace in circular pattern   |
+| 5   | Produces continuous braid                    |
+
+* Problem definition version 1.3
+
+The machine must be capable of producing consistent braiding patterns, detecting the presence of yarn strands, and operating automatically while handling materials such as rope, wool, and nylon.
+
+* Problem definition version 1.4
+
+Design a portable and cost-effective automated braiding machine capable of producing continuous and uniform braids using different types of yarn such as rope, wool, and nylon. The machine should ensure consistent braiding quality, detect yarn presence, and be easy to assemble and use, while being built from lightweight materials within a budget of ₹5,000 and a volume limit of 1.5 cubic feet.
