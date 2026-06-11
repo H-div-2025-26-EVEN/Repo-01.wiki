@@ -70,4 +70,4 @@ The machine must be capable of producing consistent braiding patterns, detecting
 
 * Problem definition version 1.4
 
-Design a portable and cost-effective automated braiding machine capable of producing continuous and uniform braids using different types of yarn such as rope, wool, and nylon. The machine should ensure consistent braiding quality, detect yarn presence, and be easy to assemble and use, while being built from lightweight materials within a budget of ₹5,000 and a volume limit of 1.5 cubic feet.
+Design a portable and  automated braiding machine capable of producing continuous and uniform braids using different types of yarn such as rope, wool, and nylon. The machine should ensure consistent braiding quality, detect yarn presence, and be easy to assemble and use, while being built from lightweight materials within a budget of ₹5,000 and a volume limit of 1.5 cubic feet.
